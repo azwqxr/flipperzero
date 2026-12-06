@@ -8,3 +8,8 @@ format:
 ```
 username/script.js
 ```
+
+# for those who dont know:
+this is a flipper zero:
+![flipper zero](https://azwqxr.github,io/files/storage/flipperzero.webp)
+[flipper docs](https://docs.flipper.net)
