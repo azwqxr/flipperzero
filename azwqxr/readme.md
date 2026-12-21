@@ -1,0 +1,6 @@
+# azwqxrOS app store </br>
+get all of the azwqxrOS apps here! </br>
+ </br>
+# DISCLAIMER: </br>
+THESE SCRIPTS HAVE ONLY BEEN TESTED ON THE UNLSHD SOFTWARE. </br>
+SUPPORT IS NOT GUARANTEED FOR THE STOCK FLIPPER SOFTWARE.
